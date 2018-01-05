@@ -14,6 +14,8 @@
 
 ### Accounts Screen
 [[https://github.com/ErikDeveloperNot/Passvault-iOS/blob/master/img/AccountsScreen_iphone8spacegrey_portrait.png]]
+1. A padlock means that an account is locked. The reason for this is the master password entered at login is not the same as the master password used to create or edit the account. There are two reasons this would happen, the wrong master password was used at login, or the account was sync'd from another device that used a different master password. If the wrong master password was entered at login go back to the login screen and enter the correct one. If the account was created with a different master password it can be recovered, check the [Recover Account Screen](#recover-account-screen)  
+2.
 
 ### Settings Screen
 [[https://github.com/ErikDeveloperNot/Passvault-iOS/blob/master/img/Settings_iphone8spacegrey_portrait.png]]
