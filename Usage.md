@@ -61,9 +61,25 @@ Sync Options, this screen will change depending on whether or not a sync account
 
 ### Account Creation Screen
 [[https://github.com/ErikDeveloperNot/Passvault-iOS/blob/master/img/AddAccount_iphone8spacegrey_portrait.png]]
+1. A unique account name  
+2. Account username  
+3. Optional account URL  
+4. Either manually enter a password and then confirm it, or use the generator  
+5. Generate a random password  
+6. Override the password generator options. Note this does not set this options as the new default options, that needs to be done from the [Settings Screen](#settings-screen). This will just change the options for generating this password  
+7. Cancel account creation  
+8. Save account  
 
 ### Account Edit Screen
 [[https://github.com/ErikDeveloperNot/Passvault-iOS/blob/master/img/EditScreen_iphone8spacegrey_portrait.png]]
-
+1. Username  
+2. Optional URL  
+3. A password can either be manually updated, or a new generated password can be created  
+4. Generate a random password  
+5. Override the password generator options. Note this does not set this options as the new default options, that needs to be done from the [Settings Screen](#settings-screen). This will just change the options for generating this password  
+6. Cancel editing without saving  
+7. Delete account  
+8. Save account updates  
+ 
 ### Recover Account Screen
 [[https://github.com/ErikDeveloperNot/Passvault-iOS/blob/master/img/DecryptPopup_iphone8spacegrey_portrait.png]]
