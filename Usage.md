@@ -3,7 +3,6 @@
 [Login Screen](#login-screen)  
 [Accounts Screen](#accounts-screen)  
 [Settings Screen](#settings-screen)
-
 [Account Creation Screen](#account-creation-screen)  
 [Account Edit Screen](#account-edit-screen)
 
