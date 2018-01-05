@@ -5,4 +5,4 @@ Passvault-iOS is the passvault client for iOS devices. Accounts created can be s
 * [Passvault Desktop - GUI](https://github.com/ErikDeveloperNot/PassvaultFX)  
 * [Passvault Desktop - Command Line](https://github.com/ErikDeveloperNot/Passvault)  
   
-Help with usage is available [here.](https://github.com/ErikDeveloperNot/Passvault-iOS/wiki/Usage)
+Help with usage is available [here](https://github.com/ErikDeveloperNot/Passvault-iOS/wiki/Usage).
