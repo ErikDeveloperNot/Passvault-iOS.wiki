@@ -83,3 +83,8 @@ Sync Options, this screen will change depending on whether or not a sync account
  
 ### Recover Account Screen
 [[https://github.com/ErikDeveloperNot/Passvault-iOS/blob/master/img/DecryptPopup_iphone8spacegrey_portrait.png]]
+1. If an account is locked, see [Accounts Screen](#accounts-screen), selecting the locked account will bring up the 'Account Password Recovery' popup. Within this popup are the options to 'Delete', 'Decrypt', or 'Cancel'. 
+* Delete, will delete the account  
+* Decrypt, will present another popup giving a chance to enter the master password used to create this account. If the correct password is entered the account will be unlocked and setup to use the current master password. If the incorrect password is entered the account will remain locked  
+* Cancel, leave the account in the locked state  
+
