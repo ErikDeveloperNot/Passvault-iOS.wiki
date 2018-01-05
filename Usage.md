@@ -18,7 +18,15 @@
 2. Pull up the [Account Creation Screen](#account-creation-screen)  
 3. Pull up the [Settings Screen](#settings-screen)  
 4. If synchronized is enabled this will kick off a sync process where new, or modified accounts are sent to the sync server, and any new of modified accounts present on the server, but not this device are pulled down  
-5. Pull up the Passvault iOS information screen
+5. Pull up the Passvault iOS information screen  
+
+***  
+Account Details - If an account is selected the following options are available  
+6. Copy Password, copies the current password to the iOS clipboard  
+7. Copy Old Password, copies the previous password to the iOS clipboard  
+8. Open URL, if a URL was specified for the account this will first copy the current password to the iOS clipboard, and then attempt to open the URL in Safari. If the account does not have a URL this option will not be available  
+9. Edit Account, pull up the [Account Edit Screen](#account-edit-screen)  
+
 
 ### Settings Screen
 [[https://github.com/ErikDeveloperNot/Passvault-iOS/blob/master/img/Settings_iphone8spacegrey_portrait.png]]
