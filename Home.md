@@ -8,3 +8,5 @@ Passvault-iOS is the passvault client for iOS devices. Accounts created can be s
 Help with usage is available [HERE](https://github.com/ErikDeveloperNot/Passvault-iOS/wiki/Usage).  
   
 Passvault-iOS is available on the [App Store](https://itunes.apple.com/us/app/passvault-password-manager/id1330943358?ls=1&mt=8).
+
+[Privacy Policy](https://github.com/ErikDeveloperNot/Passvault-iOS/wiki/Privacy-Policy)
